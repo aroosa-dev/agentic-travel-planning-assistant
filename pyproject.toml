@@ -1,0 +1,9 @@
+[project]
+name = "agentic-travel-planning-assistant"
+version = "0.1.0"
+description = "Agentic AI travel planning application using Python, FastAPI, Streamlit, and tool-calling workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.3.0",
+]
